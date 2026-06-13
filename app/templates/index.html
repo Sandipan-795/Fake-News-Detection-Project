@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+    <h1>📰 Fake News Detection System</h1>
+
+    <form action="/predict" method="post">
+        <textarea name="news" rows="6" cols="60" placeholder="Enter news here..."></textarea><br><br>
+        <button type="submit">Check News</button>
+    </form>
+
+    <hr>
+
+    {% if prediction_text %}
+        <h2>{{ prediction_text }}</h2>
+    {% endif %}
+
+    {% if confidence %}
+        <h3>Confidence: {{ confidence }}%</h3>
+    {% endif %}
+
+    <!-- ✅ GRAPH SECTION (IMPORTANT) -->
+    {% if graph %}
+        <h2>📊 Model Accuracy Graph</h2>
+        <img src="data:image/png;base64,{{ graph }}" style="width:500px;">
+    {% endif %}
+
+</body>
+</html>

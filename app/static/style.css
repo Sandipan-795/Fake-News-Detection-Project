@@ -1,0 +1,160 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* =========================
+   BACKGROUND (UPDATED SIMPLE GRADIENT)
+========================= */
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #e5e7eb;
+    min-height: 100vh;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* =========================
+   TITLE
+========================= */
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.subtitle {
+    color: #cbd5e1;
+}
+
+.result {
+    color: #ffffff;
+}
+
+.confidence {
+    color: #cbd5e1;
+}
+}
+
+.subtitle {
+    font-size: 15px;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   TEXT AREA
+========================= */
+textarea {
+    width: 90%;
+    height: 140px;
+    border-radius: 12px;
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+    outline: none;
+    resize: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: linear-gradient(90deg, #16a34a, #15803d);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   RESULT CARD
+========================= */
+.card {
+    margin-top: 30px;
+    background: #111827;
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* =========================
+   RESULT TEXT
+========================= */
+.result {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.confidence {
+    font-size: 18px;
+    margin-top: 5px;
+    color: #374151;
+}
+
+/* =========================
+   GRAPH IMAGE
+========================= */
+img {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    margin-top: 40px;
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    textarea {
+        width: 100%;
+    }
+}
