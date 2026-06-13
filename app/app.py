@@ -13,8 +13,15 @@ import base64
 app = Flask(__name__)
 
 # Load model
-model = joblib.load(r"D:\Fake-News-Detection-Clean\model\fake_news_model.pkl")
-vectorizer = joblib.load(r"D:\Fake-News-Detection-Clean\model\vectorizer.pkl")
+import os
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+model_path = os.path.join(BASE_DIR, "model", "fake_news_model.pkl")
+vectorizer_path = os.path.join(BASE_DIR, "model", "vectorizer.pkl")
+
+model = joblib.load(model_path)
+vectorizer = joblib.load(vectorizer_path)
 
 # ----------------------------
 # CLEAN TEXT
